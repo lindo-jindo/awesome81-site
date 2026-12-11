@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome81｜ハワイで生まれた、動物×バッテリーの服</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* One visual world: navy + cream, the brand's own colours. Layout idea: every section is a "cell" of a battery;
+     the charge meter is the one bold element, everything else stays quiet. */
+  --navy: #162a60;
+  --navy-deep: #0f1f49;
+  --cream: #f3ecdc;
+  --latte: #d6ccba;
+  --ink: #181e30;
+  --charge: #46cd5f;
+  --low: #eb4034;
+  --display: "Dela Gothic One", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --body: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.9; }
+img { max-width: 100%; display: block; }
+h1, h2, h3, p { margin: 0; }
+h2 { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 6.4vw, 44px); line-height: 1.35; text-wrap: balance; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--charge); outline-offset: 3px; }
+.wrap { width: min(100% - 40px, 960px); margin-inline: auto; }
+.no { font-family: var(--display); font-size: 14px; letter-spacing: .12em; display: inline-flex; align-items: center; gap: 10px; }
+.no::before { content: ""; width: 34px; height: 16px; border: 3px solid currentColor; border-radius: 4px;
+  background: linear-gradient(90deg, currentColor var(--lv, 50%), transparent 0); background-clip: content-box; padding: 2px; }
+
+/* hero */
+.hero { background: var(--navy); color: var(--cream); padding: 44px 0 56px; overflow: hidden; }
+.hero .wrap { display: grid; gap: 28px; }
+.hero .logo { width: min(78%, 420px); }
+.hero h1 { font-family: var(--display); font-weight: 400; font-size: clamp(38px, 11vw, 92px); line-height: 1.08; letter-spacing: .01em; }
+.hero h1 span { display: block; }
+.meter { display: flex; align-items: center; gap: 14px; }
+.cell { flex: 1; height: 54px; border: 5px solid var(--cream); border-radius: 12px; padding: 6px; position: relative; max-width: 520px; }
+.cell::after { content: ""; position: absolute; right: -16px; top: 12px; width: 9px; height: 20px; background: var(--cream); border-radius: 0 5px 5px 0; }
+.cell i { display: block; height: 100%; width: 100%; border-radius: 5px; background: var(--charge); transform-origin: left; animation: charge 2.6s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes charge { 0% { transform: scaleX(.02); background: var(--low); } 45% { background: #f5c428; } 100% { transform: scaleX(1); background: var(--charge); } }
+.pct { font-family: var(--display); font-size: 22px; min-width: 4ch; font-variant-numeric: tabular-nums; margin-left: 10px; }
+.lead { max-width: 30em; font-weight: 700; }
+.btn { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 17px; text-decoration: none;
+  background: var(--cream); color: var(--navy); padding: 16px 28px; border-radius: 999px; transition: transform .15s; }
+.btn:hover { transform: translateY(-2px); }
+.btn.alt { background: var(--navy); color: var(--cream); }
+.hero-photo { border-radius: 20px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; width: 100%; }
+.cap { font-size: 13px; opacity: .8; margin-top: 8px; }
+
+section { padding: 64px 0; }
+.stack { display: grid; gap: 22px; }
+.prose { max-width: 34em; display: grid; gap: 16px; }
+.quote { font-family: var(--display); font-size: clamp(22px, 5.4vw, 34px); line-height: 1.5; color: var(--navy); text-wrap: balance; }
+
+/* name */
+.name { background: var(--latte); }
+.split { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.tile { background: var(--cream); border-radius: 20px; padding: 26px; display: grid; gap: 8px; align-content: start; }
+.tile b { font-family: var(--display); font-weight: 400; font-size: clamp(34px, 9vw, 56px); color: var(--navy); line-height: 1.1; }
+
+/* animals */
+.animals { background: var(--navy); color: var(--cream); }
+.grid8 { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.card { background: var(--cream); color: var(--ink); border-radius: 18px; padding: 14px 14px 16px; display: grid; gap: 6px; }
+.card img { aspect-ratio: 1; object-fit: contain; width: 100%; }
+.card .no { color: var(--navy); font-size: 12px; }
+.card h3 { font-family: var(--display); font-weight: 400; font-size: 18px; line-height: 1.2; color: var(--navy); }
+.card small { font-size: 13px; }
+.card.soon { background: transparent; color: var(--cream); border: 3px dashed var(--cream); }
+.card.soon .no, .card.soon h3 { color: var(--cream); }
+.card.soon .q { aspect-ratio: 1; display: grid; place-items: center; font-family: var(--display); font-size: 84px; line-height: 1; }
+
+/* new */
+.shirts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-items: end; background: var(--latte); border-radius: 20px; padding: 22px 14px; }
+.shirts figure { margin: 0; text-align: center; font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+.facts { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.fact { border: 3px solid var(--navy); border-radius: 16px; padding: 16px 18px; }
+.fact b { display: block; font-family: var(--display); font-weight: 400; color: var(--navy); font-size: 24px; font-variant-numeric: tabular-nums; }
+.fact span { font-size: 14px; }
+
+/* how */
+.how { background: var(--latte); }
+.steps { counter-reset: s; display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; max-width: 36em; }
+.steps li { counter-increment: s; background: var(--cream); border-radius: 16px; padding: 16px 18px 16px 64px; position: relative; }
+.steps li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 18px; top: 14px; font-family: var(--display); color: var(--navy); font-size: 22px; }
+
+/* collab + footer */
+.collab { background: var(--navy); color: var(--cream); }
+.collab .btn { justify-self: start; }
+.handle { font-family: var(--display); font-size: clamp(22px, 6vw, 36px); word-break: break-all; }
+footer { background: var(--navy-deep); color: var(--cream); padding: 40px 0; }
+footer .wrap { display: grid; gap: 14px; }
+footer img { width: 180px; }
+footer p { font-family: var(--display); font-size: 15px; letter-spacing: .08em; }
+
+@media (min-width: 760px) {
+  .hero .wrap { grid-template-columns: 1.1fr .9fr; align-items: center; column-gap: 48px; }
+  .hero .text { display: grid; gap: 26px; }
+  .new .wrap { grid-template-columns: 1fr 1fr; align-items: center; column-gap: 48px; }
+}
+@media (max-width: 759px) { .hero .text { display: grid; gap: 22px; } }
+@media (prefers-reduced-motion: reduce) { .cell i { animation: none; } html { scroll-behavior: auto; } .btn { transition: none; } }
+
+/* --- homepage additions --- */
+.nav { position: sticky; top: 0; z-index: 20; background: var(--navy-deep); color: var(--cream); }
+.nav .wrap { display: flex; align-items: center; gap: 14px; padding: 10px 0; }
+.nav img { height: 30px; width: auto; }
+.nav ul { list-style: none; display: flex; gap: 18px; margin: 0 0 0 auto; padding: 0; font-size: 14px; font-weight: 700; overflow-x: auto; white-space: nowrap; }
+.nav a { text-decoration: none; }
+.nav .shop { font-family: var(--display); background: var(--charge); color: var(--navy-deep); padding: 8px 16px; border-radius: 999px; font-size: 14px; flex: none; }
+@media (max-width: 760px) { .nav ul { display: none; } .nav .shop { margin-left: auto; } }
+.hero { padding-top: 28px; }
+.banner { display: block; border-radius: 18px; overflow: hidden; background: #d9d2c2; }
+.banner img { width: 100%; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn.go { background: var(--charge); color: var(--navy-deep); }
+.note { font-size: 14px; opacity: .85; }
+.gift { display: grid; gap: 22px; }
+.gift img { border-radius: 18px; width: 100%; }
+@media (min-width: 820px) { .gift { grid-template-columns: 1fr 1fr; align-items: center; } }
+.story-photo { border-radius: 18px; width: min(100%, 420px); aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; }
+.reasons { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.reason { background: #fff8; border: 2px solid var(--navy); border-radius: 16px; padding: 18px 20px; }
+.reason b { display: block; font-family: var(--display); font-weight: 400; color: var(--navy); font-size: 19px; line-height: 1.5; margin-bottom: 6px; }
+.lindo { background: #1d3a2a; color: var(--cream); }
+.lindo h2 { color: var(--cream); }
+.lindo .grid { display: grid; gap: 26px; }
+@media (min-width: 820px) { .lindo .grid { grid-template-columns: 1.1fr .9fr; align-items: center; } }
+.quiz { background: var(--cream); color: var(--ink); border-radius: 22px; padding: 20px; display: grid; gap: 10px; max-width: 380px; }
+.quiz small { font-weight: 700; color: #2f6b4a; }
+.quiz p { font-weight: 900; font-size: 18px; line-height: 1.6; }
+.quiz span { display: block; border: 2px solid #1d3a2a33; border-radius: 12px; padding: 10px 14px; font-weight: 700; }
+.quiz span.ok { border-color: #2f9e5a; background: #e3f4e8; }
+.quiz em { font-style: normal; font-size: 13px; opacity: .7; }
+.sticky-buy { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); background: var(--navy-deep); display: none; }
+.sticky-buy a { display: block; text-align: center; font-family: var(--display); text-decoration: none; background: var(--charge); color: var(--navy-deep); padding: 13px; border-radius: 999px; }
+@media (max-width: 760px) { .sticky-buy { display: block; transform: translateY(110%); transition: transform .25s; } .sticky-buy.on { transform: none; } }
+.banner img { height: auto; }
+.hero .wrap { grid-template-columns: 1fr !important; }
+.new .wrap { display: grid !important; grid-template-columns: 1fr !important; }
+@media (min-width: 900px) { .hero .text { grid-template-columns: 1fr 1fr; align-items: center; column-gap: 40px; } .hero .text h1 { grid-row: span 2; } .hero .text .lead, .hero .text .cta-row { grid-column: 2; } .hero .text .meter { grid-column: 2; } }
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="メインメニュー">
+  <div class="wrap">
+    <a href="#top"><img src="logo-cream.png" alt="Awesome81"></a>
+    <ul>
+      <li><a href="#new">新作</a></li>
+      <li><a href="#story">ストーリー</a></li>
+      <li><a href="#name">名前の由来</a></li>
+      <li><a href="#animals">Battery Animals</a></li>
+      <li><a href="#how">お買い物</a></li>
+      <li><a href="#lindo">英語アプリ</a></li>
+    </ul>
+    <a class="shop" href="https://awesome81.official.ec">ストア →</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <a class="banner" href="#new"><img src="banner.jpg" width="1094" height="616" alt="NEW ARRIVAL Pau Hana Coffee Club。全3色、7,500円。12月11日（金）発売。白・グレー・黒のトレーナーと、コーヒーを飲むワニのロゴ"></a>
+    <div class="text" style="display:grid;gap:22px">
+      <h1><span>WHAT</span><span>CHARGES</span><span>YOU?</span></h1>
+      <div class="meter" aria-hidden="true"><div class="cell"><i></i></div><span class="pct" id="pct">100%</span></div>
+      <p class="lead">あなたを充電するものは、何ですか？<br>動物×バッテリーの、刺繍とプリントの服を作っています。ハワイで生まれたブランド、Awesome81です。</p>
+      <div class="cta-row"><a class="btn go" href="https://awesome81.official.ec">オンラインストアを見る →</a><a class="btn" href="#new">12.11 発売の新作を見る</a></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="new" id="new">
+  <div class="wrap stack">
+    <span class="no" style="--lv:90%">NEW｜12.11 FRI</span>
+    <h2>Pau Hana Coffee Club</h2>
+    <div class="gift">
+      <img src="gift.jpg" alt="黒いトレーナーの背中に Pau Hana Coffee Club のロゴ。白いアザラシのビーニーと、ロゴ入りのハンカチタオルを並べた写真">
+      <div class="stack">
+        <p class="prose">Pau Hana は、ハワイの言葉で「仕事終わり」。仕事が終わったら、コーヒーで充電。左胸に Awesome81 とコーヒーを飲むワニ、背中に大きく「Pau Hana Coffee Club」のトレーナーです。</p>
+        <div class="facts">
+          <div class="fact"><b>¥7,500</b><span>トレーナー｜黒・グレー・白／S〜XL</span></div>
+          <div class="fact"><b>¥13,500</b><span>ウィンターギフト3点セット（トレーナー・今治ハンカチタオル・Battery Seal ビーニー）｜送料無料</span></div>
+        </div>
+        <div class="cta-row"><a class="btn alt" href="pauhana/">くわしく見る →</a><a class="btn alt" href="https://awesome81.official.ec/items/166558595">トレーナーを見る →</a><a class="btn alt" href="https://awesome81.official.ec/items/166357665">3点セットを見る →</a></div>
+        <p class="note">発売は12月11日（金）です。ご注文をいただいてからお作りします。</p>
+      </div>
+    </div>
+    <img src="trio.jpg" alt="グレー、黒、白のトレーナーを並べた写真。胸に Awesome81 のロゴとワニ" style="border-radius:18px">
+  </div>
+</section>
+
+
+<section id="story">
+  <div class="wrap stack">
+    <span class="no" style="--lv:25%">STORY</span>
+    <h2>はじまりは、ふと浮かんだ<br>「Battery Alligator」</h2>
+    <div class="prose">
+      <p>もともとハワイのストリートブランドが好きで、Tシャツをよく買っていました。一枚でバチっとハマるような服を、自分でもデザインしてみたかった。</p>
+      <p>沖縄で働いている時に「Battery Alligator」という言葉が浮かんで、ワニの背中にバッテリーが付いているデザインを作ったら面白そうだと思ったのが、きっかけです。</p>
+      <p>2021年に自分用に作り、2023年から本格的に作るようになりました。</p>
+    </div>
+    <p class="quote">売れ線の物ではなく、<br>自分が着たいと思う物を作る。</p>
+    <p class="prose">バッテリーのついた服を着て、チャージされてくれたらうれしいです。</p>
+    <figure style="margin:0"><img class="story-photo" src="hero.jpg" alt="ハワイの草原で Battery Iwa Sweatshirt を着て立つ店主"><figcaption class="cap">Battery Iwa Sweatshirt（トレーナー）／ハワイにて</figcaption></figure>
+  </div>
+</section>
+
+<section class="name" id="name">
+  <div class="wrap stack">
+    <span class="no" style="--lv:50%">NAME</span>
+    <h2>名前の由来</h2>
+    <div class="split">
+      <div class="tile"><b>Awesome</b><p>アメリカにいた時、ローカルがよく使っていた言葉。「カッコいい」「イケてる」という意味で捉えています。</p></div>
+      <div class="tile"><b>+81</b><p>日本の国番号。世界のどこにいても、日本をレップして発信していく、という意味です。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="animals" id="animals">
+  <div class="wrap stack">
+    <span class="no" style="--lv:75%">BATTERY ANIMALS</span>
+    <h2>背中に電池を背負った、8匹</h2>
+    <div class="grid8">
+      <article class="card"><img src="c1.png" alt="ワニのイラスト"><span class="no" style="--lv:100%">No.001</span><h3>ALLIGATOR</h3><small>ワニ</small></article>
+      <article class="card"><img src="c2.png" alt="サイのイラスト"><span class="no" style="--lv:100%">No.002</span><h3>RHINO</h3><small>サイ</small></article>
+      <article class="card"><img src="c3.png" alt="フクロウのイラスト"><span class="no" style="--lv:100%">No.003</span><h3>OWL</h3><small>フクロウ</small></article>
+      <article class="card"><img src="c4.png" alt="イルカのイラスト"><span class="no" style="--lv:100%">No.004</span><h3>DOLPHIN</h3><small>イルカ</small></article>
+      <article class="card"><img src="c5.png" alt="ペンギンのイラスト"><span class="no" style="--lv:100%">No.005</span><h3>PENGUIN</h3><small>ペンギン</small></article>
+      <article class="card"><img src="c6.png" alt="イワ（鳥）のイラスト"><span class="no" style="--lv:100%">No.006</span><h3>IWA</h3><small>イワ</small></article>
+      <article class="card"><img src="c7.png" alt="コアラのイラスト"><span class="no" style="--lv:100%">No.007</span><h3>KOALA</h3><small>コアラ</small></article>
+      <article class="card"><img src="c8.png" alt="アザラシのイラスト"><span class="no" style="--lv:100%">No.008</span><h3>SEAL</h3><small>アザラシ</small></article>
+      <article class="card soon"><div class="q" aria-hidden="true">?</div><span class="no" style="--lv:15%">No.009</span><h3>COMING SOON</h3><small>充電中です</small></article>
+    </div>
+    <p class="prose">Tシャツ、パーカー、トレーナー、キャップなどで展開しています。お気に入りの1匹を、ストアで探してみてください。</p>
+    <div><a class="btn alt" href="https://awesome81.official.ec">8匹のアイテムを見る →</a></div>
+  </div>
+</section>
+
+
+
+<section class="how" id="how">
+  <div class="wrap stack">
+    <span class="no" style="--lv:100%">HOW TO BUY</span>
+    <h2>お買い物について</h2>
+    <div class="reasons">
+      <div class="reason"><b>ご注文から2〜3週間ほど</b>全品受注生産です。ご注文をいただいてから、1枚ずつお作りします。</div>
+      <div class="reason"><b>送料は全国一律700円</b>10,000円以上のご注文で、送料無料です。日本国内へのお届けです。</div>
+      <div class="reason"><b>ご相談はInstagramへ</b>サイズや色で迷ったら、@awesome81_store のDMでお気軽にどうぞ。</div>
+    </div>
+    <ol class="steps">
+      <li>オンラインストア（BASE）を開きます。</li>
+      <li>気になる商品を選びます。ギフトセットの色とサイズは、ご注文時の備考欄にお書きください。</li>
+      <li>BASEの画面にそってご注文ください。</li>
+      <li>Awesome81は全品受注生産です。ご注文をいただいてから作るため、ご注文から2〜3週間ほどお時間をいただきます。</li>
+    </ol>
+    <div><a class="btn alt" href="https://awesome81.official.ec">awesome81.official.ec を開く →</a></div>
+  </div>
+</section>
+
+<section class="lindo" id="lindo">
+  <div class="wrap grid">
+    <div class="stack">
+      <span class="no" style="--lv:40%">APP｜開発中</span>
+      <h2>英語フレーズのアプリ<br>「LINDO」も作っています</h2>
+      <div class="prose">
+        <p>犬のリンドと一緒に、カフェでの注文や買い物で使える英語フレーズを、3択のクイズで学べるアプリです。ハワイの言葉の問題も出てきます。</p>
+        <p>正解するとコインがたまり、リンドに Awesome81 の服を着せられます。いまは開発中で、どなたでもお試しいただけます。</p>
+      </div>
+      <div class="cta-row"><a class="btn go" href="https://lindo-2xgi.onrender.com/">LINDO をためしてみる →</a></div>
+      <p class="note">最初の表示に30秒ほどかかることがあります。</p>
+    </div>
+    <div class="quiz" aria-label="アプリに出てくる問題の例">
+      <small>☕ カフェでの注文</small>
+      <p>店員さんが注文を聞くときの言葉はどれ？</p>
+      <span>Where are you from?</span>
+      <span>How have you been?</span>
+      <span class="ok">What can I get for you? ✓</span>
+      <em>アプリに出てくる問題の例です</em>
+    </div>
+  </div>
+</section>
+
+<section class="collab" id="collab">
+  <div class="wrap stack">
+    <span class="no" style="--lv:100%">COLLAB</span>
+    <h2>一緒に、何か作りませんか</h2>
+    <div class="prose">
+      <p>コーヒーとハワイのカルチャーが好きです。お店のロゴにバッテリーをつけたり、ワニがコーヒーを持っているデザインにしたり。そんなコラボをしたいと考えています。</p>
+      <p>チームやグループのお揃いTシャツも作っています。ご相談は、InstagramのDMからお気軽にどうぞ。</p>
+    </div>
+    <p class="handle">@awesome81_store</p>
+    <a class="btn" href="https://www.instagram.com/awesome81_store/">Instagramを開く →</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="logo-cream.png" alt="Awesome81">
+    <p>FROM +81 TO THE WORLD</p>
+    <p style="margin-top:18px"><a class="btn go" href="https://awesome81.official.ec">オンラインストアを見る →</a></p>
+  </div>
+</footer>
+
+<div class="sticky-buy"><a href="https://awesome81.official.ec">オンラインストアを見る →</a></div>
+
+<script>
+(function () {
+  var bar = document.querySelector('.sticky-buy');
+  if (bar) { var ft = document.querySelector('footer'); var f = function () { var nearEnd = ft && ft.getBoundingClientRect().top < window.innerHeight - 40; bar.classList.toggle('on', window.scrollY > 620 && !nearEnd); }; window.addEventListener('scroll', f, { passive: true }); f(); }
+})();
+(function () {
+  var el = document.getElementById('pct');
+  if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var t0 = performance.now(), dur = 2600;
+  function tick(now) {
+    var t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
+    el.textContent = Math.max(1, Math.round(e * 100)) + '%';
+    if (t < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pau Hana Coffee Club｜Awesome81</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+/* Plan: one product, one action. Latte paper + navy ink (the sweatshirt's own colours); coffee-brown as the single accent.
+   Every screen ends in the same button, so the reader is never more than one scroll from the store. */
+:root { --navy:#162a60; --navy-deep:#0f1f49; --cream:#f3ecdc; --latte:#e3d9c6; --ink:#181e30; --coffee:#6b4a2f; --go:#46cd5f;
+  --display:"Dela Gothic One","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif; --body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; color-scheme:light; }
+* { box-sizing:border-box; } html { scroll-behavior:smooth; }
+body { margin:0; background:var(--cream); color:var(--ink); font-family:var(--body); font-size:17px; line-height:1.9; }
+img { max-width:100%; height:auto; display:block; } h1,h2,h3,p { margin:0; }
+h2 { font-family:var(--display); font-weight:400; font-size:clamp(25px,6.2vw,40px); line-height:1.4; color:var(--navy); text-wrap:balance; }
+.wrap { width:min(100% - 40px, 920px); margin-inline:auto; } section { padding:56px 0; } .stack { display:grid; gap:20px; }
+.eyebrow { font-family:var(--display); font-size:13px; letter-spacing:.14em; color:var(--coffee); }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; font-family:var(--display); font-size:18px; text-decoration:none; background:var(--go); color:var(--navy-deep); padding:17px 30px; border-radius:999px; transition:transform .15s; }
+.btn:hover { transform:translateY(-2px); } .btn.ghost { background:transparent; color:var(--navy); border:3px solid var(--navy); }
+a:focus-visible, button:focus-visible { outline:3px solid var(--coffee); outline-offset:3px; }
+.note { font-size:14px; opacity:.8; }
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top { background:var(--navy-deep); color:var(--cream); position:sticky; top:0; z-index:20; }
+.top .wrap { display:flex; align-items:center; justify-content:space-between; padding:10px 0; }
+.top img { height:28px; width:auto; }
+.top a.buy { font-family:var(--display); font-size:14px; text-decoration:none; background:var(--go); color:var(--navy-deep); padding:8px 16px; border-radius:999px; }
+.hero { background:var(--latte); padding:24px 0 48px; }
+.hero .banner { border-radius:18px; overflow:hidden; }
+.hero h1 { font-family:var(--display); font-weight:400; color:var(--navy); font-size:clamp(34px,9.6vw,72px); line-height:1.15; }
+.hero .lead { font-weight:700; max-width:30em; }
+.row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:0; list-style:none; }
+.chips li { border:2px solid var(--navy); color:var(--navy); border-radius:999px; padding:4px 14px; font-weight:700; font-size:14px; background:#fff7; }
+</style>
+<div class="top"><div class="wrap">
+  <img src="logo-cream.png" alt="Awesome81">
+  <a class="buy" href="https://awesome81.official.ec/items/166558595">トレーナーを買う →</a>
+</div></div>
+
+<header class="hero">
+  <div class="wrap stack">
+    <div class="banner"><img src="banner.jpg" width="1094" height="616" alt="NEW ARRIVAL Pau Hana Coffee Club。全3色、7,500円。12月11日（金）発売。白・グレー・黒のトレーナーと、コーヒーを飲むワニのロゴ"></div>
+    <span class="eyebrow">NEW ARRIVAL｜12.11 FRI</span>
+    <h1>仕事が終わったら、<br>コーヒーで充電。</h1>
+    <p class="lead">「Pau Hana（パウハナ）」は、ハワイの言葉で「仕事終わり」。その時間のためのトレーナーを、ハワイで生まれたブランド Awesome81 が作りました。</p>
+    <ul class="chips"><li>¥7,500</li><li>黒・グレー・白</li><li>S〜XL</li><li>受注生産</li></ul>
+    <div class="row"><a class="btn" href="https://awesome81.official.ec/items/166558595">トレーナーを買う →</a><a class="btn ghost" href="#detail">くわしく見る</a></div>
+    <p class="note">発売は12月11日（金）です。ご注文をいただいてから、1枚ずつお作りします。</p>
+  </div>
+</header>
+
+<style>
+.detail .grid { display:grid; gap:24px; }
+@media (min-width:820px) { .detail .grid { grid-template-columns:1.05fr .95fr; align-items:start; } }
+.viewer { background:#ece8de; border-radius:20px; padding:18px; display:grid; gap:14px; }
+.viewer .shot { aspect-ratio:1/1; display:grid; place-items:center; }
+.viewer .shot img { max-height:100%; width:auto; }
+.seg { display:flex; gap:8px; flex-wrap:wrap; }
+.seg button { font:inherit; font-weight:900; cursor:pointer; border:2px solid var(--navy); background:transparent; color:var(--navy); border-radius:999px; padding:8px 16px; min-height:44px; }
+.seg button[aria-pressed="true"] { background:var(--navy); color:var(--cream); }
+.seg .sw { display:inline-block; width:14px; height:14px; border-radius:50%; border:2px solid #0003; margin-right:6px; vertical-align:-2px; }
+.points { display:grid; gap:12px; padding:0; margin:0; list-style:none; }
+.points li { background:#fff9; border-left:6px solid var(--coffee); border-radius:10px; padding:14px 16px; }
+.points b { display:block; color:var(--navy); font-size:18px; }
+</style>
+<main>
+<section class="detail" id="detail">
+  <div class="wrap stack">
+    <span class="eyebrow">THE SWEATSHIRT</span>
+    <h2>胸にワニ、背中にクラブのロゴ</h2>
+    <div class="grid">
+      <div class="viewer">
+        <div class="shot"><img id="shot" src="gray-back.jpg" alt="グレーのトレーナーの背中。大きく Pau Hana Coffee Club のロゴ"></div>
+        <div class="seg" role="group" aria-label="色を選ぶ">
+          <button type="button" data-color="gray" aria-pressed="true"><span class="sw" style="background:#b9b9b9"></span>グレー</button>
+          <button type="button" data-color="black" aria-pressed="false"><span class="sw" style="background:#111"></span>黒</button>
+          <button type="button" data-color="white" aria-pressed="false"><span class="sw" style="background:#fff"></span>白</button>
+        </div>
+        <div class="seg" role="group" aria-label="向きを選ぶ">
+          <button type="button" data-side="back" aria-pressed="true">背中</button>
+          <button type="button" data-side="front" aria-pressed="false">前</button>
+        </div>
+      </div>
+      <ul class="points">
+        <li><b>前：Awesome81 と、コーヒーを飲むワニ</b>左胸に、ブランドのロゴと、背中にバッテリーを積んだワニ。カップから湯気が上がっています。</li>
+        <li><b>背中：Pau Hana Coffee Club</b>背中いっぱいに、クラブのロゴを入れました。</li>
+        <li><b>3色・4サイズ</b>黒、グレー、白。サイズは S・M・L・XL です。</li>
+        <li><b>プリントで仕上げています</b>ロゴとワニは、プリントです。</li>
+      </ul>
+    </div>
+    <img src="trio.jpg" alt="グレー、黒、白のトレーナーを重ねて置いた写真。胸に Awesome81 のロゴとワニ" style="border-radius:18px">
+    <p class="note">この1枚は、実物を撮った写真です。上の色の切り替えは、商品画像です。</p>
+    <div><a class="btn" href="https://awesome81.official.ec/items/166558595">トレーナーを買う →</a></div>
+  </div>
+</section>
+
+<style>
+.word { background:var(--navy); color:var(--cream); }
+.word h2 { color:var(--cream); }
+.word .big { font-family:var(--display); font-size:clamp(40px,12vw,96px); line-height:1.1; }
+.word dl { display:grid; gap:12px; margin:0; max-width:34em; }
+.word dt { font-family:var(--display); font-size:20px; }
+.word dd { margin:0 0 6px; }
+.word .q { font-family:var(--display); font-size:clamp(20px,5vw,30px); line-height:1.6; }
+</style>
+<section class="word">
+  <div class="wrap stack">
+    <span class="eyebrow" style="color:#e9c9a3">THE NAME</span>
+    <p class="big">Pau Hana</p>
+    <dl>
+      <dt>Pau ＝ 終わり</dt><dd>「I'm pau.」で「終わったよ」。</dd>
+      <dt>Hana ＝ 仕事</dt><dd>合わせて「仕事終わり」。ハワイでは、夕方のお店の看板やメニューでも見かける言葉です。</dd>
+    </dl>
+    <p class="q">WHAT CHARGES YOU?<br>あなたを充電するものは、何ですか？</p>
+    <p style="max-width:34em">ハワイにいた頃、仕事が終わったあとは、サンセットを観ながらコーヒーを飲んでいました。Pau Hana Coffee Club は、そんな「仕事終わりのコーヒー」のトレーナーです。</p>
+    <p class="note" style="margin-top:-8px">— Awesome81 店主</p>
+  </div>
+</section>
+
+<style>
+.gift .grid { display:grid; gap:24px; }
+@media (min-width:820px) { .gift .grid { grid-template-columns:1fr 1fr; align-items:center; } }
+.gift img { border-radius:18px; }
+.price { display:grid; gap:10px; }
+.price div { border:3px solid var(--navy); border-radius:16px; padding:14px 18px; background:#fff9; }
+.price b { font-family:var(--display); font-weight:400; font-size:26px; color:var(--navy); display:block; line-height:1.4; }
+</style>
+<section class="gift" id="gift">
+  <div class="wrap stack">
+    <span class="eyebrow">WINTER GIFT SET</span>
+    <h2>贈り物には、3点のセットも</h2>
+    <div class="grid">
+      <img src="gift.jpg" alt="黒いトレーナーの背中に Pau Hana Coffee Club のロゴ。白いアザラシのビーニーと、ロゴ入りのハンカチタオルを並べた写真">
+      <div class="stack">
+        <p>トレーナーに、ロゴを刺繍した今治のハンカチタオルと、アザラシの刺繍が入ったビーニーを合わせた、冬のギフトセットです。</p>
+        <div class="price">
+          <div><b>¥7,500</b>トレーナー（黒・グレー・白／S〜XL）</div>
+          <div><b>¥13,500</b>ウィンターギフト3点セット（トレーナー・今治ハンカチタオル・Battery Seal ビーニー）<br><strong style="color:var(--coffee)">10,000円以上なので、送料無料です。</strong></div>
+        </div>
+        <p class="note">ビーニーは、黒・緑・グレー・ピンク・白の5色です。セットの色とサイズは、ご注文のときに備考欄にお書きください。</p>
+        <div><a class="btn" href="https://awesome81.official.ec/items/166357665">3点セットを買う →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.buy-info { background:var(--latte); }
+.cards { display:grid; gap:14px; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); }
+.card { background:var(--cream); border-radius:16px; padding:18px 20px; }
+.card b { font-family:var(--display); font-weight:400; color:var(--navy); font-size:19px; display:block; line-height:1.5; margin-bottom:4px; }
+.steps { counter-reset:s; display:grid; gap:10px; padding:0; margin:0; list-style:none; max-width:36em; }
+.steps li { counter-increment:s; display:grid; grid-template-columns:auto 1fr; gap:14px; align-items:start; }
+.steps li::before { content:counter(s); font-family:var(--display); background:var(--navy); color:var(--cream); width:34px; height:34px; border-radius:50%; display:grid; place-items:center; font-size:16px; }
+</style>
+<section class="buy-info" id="how">
+  <div class="wrap stack">
+    <span class="eyebrow">HOW TO BUY</span>
+    <h2>お買い物の前に</h2>
+    <div class="cards">
+      <div class="card"><b>ご注文から2〜3週間ほど</b>全品受注生産です。ご注文をいただいてから、1枚ずつお作りします。</div>
+      <div class="card"><b>送料は全国一律700円</b>10,000円以上のご注文で、送料無料です。日本国内へのお届けです。</div>
+      <div class="card"><b>迷ったら、Instagramへ</b>サイズや色のご相談は、@awesome81_store のDMでお気軽にどうぞ。</div>
+    </div>
+    <ol class="steps">
+      <li>下のボタンから、オンラインストア（BASE）を開きます。</li>
+      <li>「Pau Hana Coffee Club」か「ウィンターギフトセット」を選びます。</li>
+      <li>色とサイズを選んで、画面にそってご注文ください。</li>
+    </ol>
+    <div class="row"><a class="btn" href="https://awesome81.official.ec/items/166558595">トレーナーを買う →</a><a class="btn ghost" href="https://www.instagram.com/awesome81_store/">Instagramで相談する</a></div>
+  </div>
+</section>
+</main>
+
+<style>
+footer { background:var(--navy-deep); color:var(--cream); padding:40px 0 110px; }
+footer img { width:min(60%,260px); }
+footer p { font-family:var(--display); font-size:13px; letter-spacing:.12em; margin-top:10px; }
+.sticky { position:fixed; left:0; right:0; bottom:0; z-index:30; padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px)); background:var(--navy-deep); transform:translateY(110%); transition:transform .25s; }
+.sticky.on { transform:none; }
+.sticky a { display:flex; justify-content:center; gap:10px; font-family:var(--display); text-decoration:none; background:var(--go); color:var(--navy-deep); padding:13px; border-radius:999px; }
+.sticky small { font-family:var(--body); font-weight:900; }
+</style>
+<footer><div class="wrap">
+  <img src="logo-cream.png" alt="Awesome81">
+  <p>BORN IN HAWAII ｜ FROM +81 TO THE WORLD</p>
+</div></footer>
+<div class="sticky" id="sticky"><a href="https://awesome81.official.ec/items/166558595">トレーナーを買う → <small>¥7,500</small></a></div>
+
+<script>
+(function () {
+  var color = 'gray', side = 'back', img = document.getElementById('shot');
+  var names = { gray: 'グレー', black: '黒', white: '白' };
+  function show() {
+    img.src = color + '-' + side + '.jpg';
+    img.alt = names[color] + 'のトレーナーの' + (side === 'back' ? '背中。大きく Pau Hana Coffee Club のロゴ' : '前。左胸に Awesome81 のロゴとコーヒーを飲むワニ');
+  }
+  document.querySelectorAll('.seg button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.dataset.color) color = b.dataset.color;
+      if (b.dataset.side) side = b.dataset.side;
+      b.parentNode.querySelectorAll('button').forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+      show();
+    });
+  });
+  var bar = document.getElementById('sticky');
+  function f() { bar.classList.toggle('on', window.scrollY > 700); }
+  window.addEventListener('scroll', f, { passive: true }); f();
+})();
+</script>
+</body>
+</html>
